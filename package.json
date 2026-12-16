@@ -17,5 +17,8 @@
     "npm-run-all2": "^8.0.4",
     "prettier": "^2.7.1",
     "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "minimatch": "^11.0.8"
   }
 }
